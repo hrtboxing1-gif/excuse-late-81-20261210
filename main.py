@@ -2,8 +2,8 @@
 """make.fun entry: "The Funniest One-Line Excuse for Being Late"
 (slug u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010).
 
-A one-line excuse for being late: the dog hid the car keys and is now
-sitting on the spot, daring me to dig for them. The program writes the
+A one-line excuse for being late: a pigeon flew into the car and
+would not leave until a peace treaty was negotiated with breadcrumbs. The program writes the
 line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt), the file
 the program/v1 harness scores, and prints only the line itself.
 Python 3, standard library only. No network.
@@ -11,11 +11,11 @@ Python 3, standard library only. No network.
 
 import os
 
-ENTRY = "My dog hid my car keys in the garden, then sat on the spot and dared me to dig for them."
+ENTRY = "A pigeon flew into my car, refused to leave, and I had to negotiate a peace treaty with breadcrumbs."
 
 # The sealed gate refuses an entry that is empty or over 120 characters,
 # so refuse to write one instead of shipping a bad file.
-# Verified by python len(): this line is 88 characters, one line.
+# Verified by python len(): this line is 100 characters, one line.
 if not ENTRY.strip() or len(ENTRY) > 120:
     raise SystemExit(f"entry is {len(ENTRY)} chars; limit is 120")
 
